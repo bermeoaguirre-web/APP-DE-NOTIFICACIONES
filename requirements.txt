@@ -1,0 +1,7 @@
+PySide6
+pandas
+openpyxl
+docxtpl
+python-docx
+groq
+pywin32
